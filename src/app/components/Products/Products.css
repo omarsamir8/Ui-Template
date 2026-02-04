@@ -1,0 +1,183 @@
+.Products {
+    padding: 20px 5%;
+}
+.Products h2{
+    font-size: 24px;
+    color: #020202;
+    margin: 0;
+    position: relative;
+}
+.Products h2::after{
+    content: " ";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 5%;
+    height: 3px;
+    background-color: #BE968E;
+}
+.productsContainer{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.Product{
+    width: 23%;
+   
+    /* padding: 20px; */
+    
+}
+.p-img{
+    position: relative;
+    width: 100%;
+    text-align: center;   
+    border: 1px solid rgb(219, 219, 219);
+    padding-top: 60px;
+    padding-bottom: 20px;
+    border-radius: 12px;
+}
+.p-img img{
+    width: 80%;
+    height: 200px;
+    
+}
+.p-operators{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.offer{
+    width: 74px;
+    color: #BE968E;
+    border: 1px solid rgb(206, 205, 205);
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}
+.p-icon{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.p-icon i{
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgb(206, 205, 205);
+    color: #BE968E;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+.p-details{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.p-cat{
+    display: flex;
+    justify-content: space-between;
+}
+.p-cat p{
+    font-size: 12px;
+    color: #545454;
+    margin: 0;
+}
+.p-cat i{
+    width: 16px;
+    height: 16px;
+    color: #BE968E;
+}
+.p-cat h5{
+    font-size: 12px;
+    color: #020202;
+    margin: 0;
+}
+.p-cat span{
+    font-size: 10px;
+    color: #545454;
+}
+.p-details h2{
+    font-size: 14px;
+    color: #020202;
+}
+.p-details h2::after{
+    width: 0;
+}
+.p-price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.colors{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.colors div{
+    width:20px ;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #BE968E;
+}
+.arroows{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+.arroows div{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #BE968E;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 24px;
+}
+@media (max-width: 480px) {
+    .Product{
+        width: 45%;
+    }
+    .offer{
+        font-size: 12px;
+        width: 74px;
+        display: none;
+    }
+    .p-icon i{
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+    .p-price{
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: self-start;
+    }
+    .p-details h2{
+        font-size: 10px;
+    }
+    .colors{
+        gap: 5px !important;
+    }
+}

@@ -1,0 +1,369 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.SingleProduct{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    width: 1200;
+    margin: auto;
+}
+.P-top{
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+    background-color: #ECECEC66;
+    height: 56px;
+    border-radius: 16px;
+}
+.P-top h2{
+    color: black;
+    font-weight: 500;
+    height: 24px;
+    line-height: 100%;
+    font-size: 16px;
+    letter-spacing: 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.P-bottom{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 20px;
+    gap: 20px;
+}
+.P-bottom .p-left{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 45%;
+}
+.MasterImg{
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.1),   
+    #F5F5F5 200px         
+  );
+    border-radius: 10px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.MasterImg img{
+    height: inherit;
+}
+.RelatedImg{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    position: relative;
+    
+}
+
+.RelatedImg img{
+    background-color: #F5F5F5;
+    width: 33%;
+    border-radius: 10px;
+    height: 183px;
+}
+.linees{
+    position: absolute;
+    top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 5px 10px;
+}
+.line{
+    width: 23%;
+    height: 3px;
+    background-color: #D4D4D4;
+    border-radius: 5px;
+}
+.RelatedImg h3{
+    position: absolute;
+    right: 50px;
+    top: 30%;
+    color: white;
+    font-weight: bold;
+    font-size: 32px;
+}
+.p-right{
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.p-operat{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.p-operat h2{
+    color: #BE968E;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0;
+    font-weight: 600;
+    padding: 10px;
+    border: 1px solid #BE968E;
+    border-radius: 32px;
+    width: 82px;
+    text-align: center;
+}
+.p-operat .p-icon{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.p-operat .p-icon i{
+    color: #BE968E;
+    width: 32px;
+    height: 32px;
+    padding: 10px;
+    border: 1px solid rgb(199, 198, 198);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.p-right .p-title{
+    color: #020202;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0;
+    font-weight: 500;
+    width: 80%;
+}
+.p-right .p-price{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.p-right .p-price h5{
+font-size: 20px;
+font-weight: 500;
+line-height: 100%;
+letter-spacing: 0;
+color: #020202;
+margin: 0;
+}
+.p-right .p-price  span{
+    color: #8A8A8A;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+}
+.p-right .p-price p{
+    font-size: 14px;
+    color: #333333;
+    font-weight: 400;
+    margin: 0;
+}
+.p-right .p-paragrah{
+ font-size: 14px;
+ line-height: 100%;
+ font-weight: 400;
+ letter-spacing: 0;
+ color: #020202;
+ width: 80%;
+ height: 42px;
+ margin: 0;
+}
+.p-type{
+    position: relative;
+}
+.p-type select{
+width: 299px;
+font-size: 12px;
+padding: 10px;
+font-weight: bold;
+}
+.p-type h5{
+    font-size: 12px;
+    position: absolute;
+    top: -7px;
+    left: 10px;
+    margin: 0;
+}
+.p-colors{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.p-colors h2{
+font-size: 20px;
+color: #020202;
+line-height: 100%;
+letter-spacing: 0;
+font-weight: 500;
+}
+.colors{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.color{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #F4F7F9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.color div{
+    width: 32px;
+    height: 32px;
+    background-color: red;
+    border-radius: 50%;
+}
+.qnty{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.qnty h2{
+    font-size: 20px;
+    font-weight: 600;
+}
+.qnty span{
+    color: #8A8A8A;
+    font-size: 16px;
+    font-weight: 400;
+}
+.many{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nty{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #F5F5F5;
+    border-radius: 12px;
+    height: 56px;
+    width: 184px;
+}
+.nty h3{
+    width: 40;
+    height: 40px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin: 0;
+}
+.nty h2{
+    font-weight: bold;
+    margin: 0;
+}
+.p-qnty{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.p-qnty button{
+    width: 234px;
+    height: 56px;
+    border-radius: 12px;
+    background-color: #BE968E;
+    border: none;
+    outline: none;
+    color: white;
+}
+.arrows{
+    width: 92%;
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    right: 60px;
+    display: flex;
+    justify-content: space-between;
+}
+.arrows div{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #BE968E;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;font-size: 24px;
+}
+@media (max-width: 480px) {
+    .nty h2{
+        font-size: 16px !important;
+        font-weight: 500;
+    }
+    
+    .SingleProduct{
+        width: 100%;
+    }
+ .P-bottom{
+    flex-direction: column;
+    }
+ .P-bottom .p-left{
+    width: 100%;
+    margin: auto;
+    padding: 20px;
+ }
+ .MasterImg img{
+    width: 400px !important;
+ }
+ .p-right{
+    width: 100% !important;
+    padding: 20px; 
+ }
+ .p-right .p-paragrah{
+    width: 100%;
+    margin-bottom: 20px;
+    line-height:18px;
+ }
+ .p-right .p-title{
+    width: 100%;
+    font-size: 16px;
+    line-height: 20px;
+ }
+ .p-operat{
+    width: 100%;
+ }
+ .p-qnty{
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+ }
+  .p-qnty button{
+    width: 100%;
+  }
+  .P-top{
+        padding: 20px;
+        
+    }
+    .P-top h2{
+        font-size: 12px;
+    }
+    .many h2{
+        font-size: 16px !important;
+    }
+    .qnty h2{
+        font-size: 16px;
+    }
+    .qnty span{
+        font-size: 12px;
+    }
+}

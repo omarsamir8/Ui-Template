@@ -1,0 +1,54 @@
+.Footer{
+    padding: 20px 5%;
+    background-image: url('/Assets/footerimg.jpg');
+    background-position: 0 30%;
+    background-blend-mode: multiply;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 24%;
+}
+.info p{
+    font-size: 14px;
+    color: #FFFFFF;
+}
+.help h2,.subscripe h2{
+    font-size: 24px;
+    color: #FFFFFF;
+}
+.help ul{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.help ul li{
+   color: white;
+   font-size: 10px;
+}
+.subscripe{
+    width: 30%;
+}
+@media (max-width: 480px) {
+ .info { 
+    width: 100%;
+ }
+ .help{
+    width: 40%;
+ }
+ .subscripe{
+    width: 100%;
+ }
+ .help h2,.subscripe h2{
+    font-size: 16px;
+ }
+}

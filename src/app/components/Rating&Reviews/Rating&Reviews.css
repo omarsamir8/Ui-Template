@@ -1,0 +1,185 @@
+.reatingandreviews{
+    padding: 20px 5%;
+}
+.rating{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.rating h2{
+    font-size: 24px;
+    color: #020202;
+    position: relative;
+}
+.rating h2::after{
+    content: " ";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 5%;
+    height: 3px;
+    background-color: #BE968E;
+}
+.RateDetails{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.RateDetails .rateavarege{
+    width: 25%;
+}
+.RateDetails .rateavarege h1{
+    font-size: 120px;
+}
+.RateDetails .rateavarege span{
+    font-size: 24px;
+    color: #B0B0B0;
+}
+.rateprogress{
+    width: 50%;
+}
+.rateprogress div{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.rateprogress div i{
+    color: #BE968E;
+}
+.rateprogress div h5{
+    margin: 0;
+    color: #545454;
+    font-size: 20px;
+}
+.rateprogress div progress{
+    width: 363px;
+    color:#BE968E ;
+    appearance: none;
+    border-radius: 10px;
+    height: 6px;
+}
+progress::-webkit-progress-value {
+  background-color: #BE968E; 
+  border-radius: 10px;
+}
+progress::-moz-progress-bar {
+  background-color: #BE968E; /* للـ Firefox */
+  border-radius: 10px;
+}
+progress::-webkit-progress-bar {
+  background-color: #eee; /* خلفية البار */
+  border-radius: 10px;
+}
+.totalrate {
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    align-items: center;
+}
+.totalrate p{
+    margin: 0;
+    font-size: 16px;
+    color: #545454;
+    font-weight: 400;
+}
+.totalrate h3{
+    font-size: 60px;
+    color: #020202;
+    font-weight: 600;
+}
+.totalrate button{
+    border: none;
+    outline: none;
+    background-color: #BE968E;
+    color: white;
+    height: 56px;
+    width: 186px;
+    border-radius: 12px;
+}
+.reviews{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.review{
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+.reviewowner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.reviewowner div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.reviewowner div h2{
+    font-size: 20px;
+    margin: 0;
+    color: #000000;
+}
+.reviewowner div .stars{
+    color: #BE968E;
+    display: flex;
+    gap: 5px;
+}
+.reviewowner p{
+    font-size: 14px;
+    color: #545454;
+    margin: 0;
+}
+.review h5{
+    font-size: 14px;
+    color: #545454;
+}
+.reviews button{
+    width: 207px;
+    height: 53px;
+    border-radius: 12px;
+    background-color: #F5F5F5;
+    color: #BE968E;
+    border: none;
+    outline: none;
+    margin: auto;
+}
+@media (max-width: 480px) {
+    .review h5{
+        font-size: 12px;
+    }
+    .reviewowner p{
+        font-size: 10px;
+    }
+    .reviewowner div .stars i{
+        width: 14px;
+    }
+    .reviewowner div h2{
+        font-size: 14px;
+    }
+    .RateDetails{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .RateDetails .rateavarege{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .rateavarege{
+        display: flex;
+        flex-direction: row;
+    }
+    .rateprogress{
+        width: 100%;
+    }
+    .totalrate{
+        width: 100%;
+        display: none;
+    }
+}
